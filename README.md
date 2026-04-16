@@ -1,16 +1,78 @@
-## Hi there 👋
+# 👋 Hi, I'm Muskan Pathan
 
-<!--
-**muskan1234-wq/muskan1234-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Final Year CSE Student | Android Developer | Front End Developer | Backend Developer | Full Stack Developer | Web Developer 
 
-Here are some ideas to get you started:
+I am passionate about building real-world, impactful applications that combine software development with hardware integration. My work focuses on Android development, IoT systems, and AI-powered solutions that solve practical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science & Engineering  
+- 🏫 BMIT College,Solapur
+- 💡 Interested in Android Development, AI, IoT & Full Stack Development  
+- 🔭 Currently working on real-time smart systems & AI-based applications  
+- 🎯 Goal: To become a skilled Software Engineer and build innovative tech solutions  
+
+---
+
+## 📂 Featured Projects
+
+### 🚑 RapidRescue – Accident Detection & Alert System
+- Android app that detects accidents using sensors  
+- Sends automatic SMS & call with live location  
+- Includes "I am OK" safety confirmation feature  
+- Real-time emergency response system  
+
+---
+
+### ♿ Smart Voice-Controlled Wheelchair
+- Android app with voice + button controls  
+- Uses Arduino Uno, L298N motor driver & Bluetooth module  
+- Provides mobility assistance for disabled users  
+- Includes obstacle detection & emergency features
+  
+---
+
+### 🌐 Full Stack Website MERN Stack Virtual Assistant (PHP + MySQL)
+- User registration & login system  
+- Data stored in MySQL database  
+- Tested using XAMPP server  
+- Backend connectivity verified  
+
+---
+
+## 🛠 Skills
+
+### 💻 Programming Languages
+
+- Frontend : HtML, CSS, JavaScript, React.js
+- Backend : Node.js, Express.js
+- Databases : Mysql, MongoDB
+- Programming : Java, SQL, PHP, Python, OOP
+- Tools : Android Studio, VS Code, MS Office
+- Soft Skill : Problem-Solving, Teamwork
+
+---
+
+## 🎓 Education
+
+🎓 Bachelor of Technology (B.Tech)  
+💻 Computer Science & Engineering  
+🏫 BMIT College, Solapur
+
+---
+
+## 📫 Connect with Me
+
+- 📧 Email: [muskanpathan650@gmail.com](mailto:muskanpathan650@gmail.com)  
+- 🔗 LinkedIn: [muskan-pathan-2bb610300](https://www.linkedin.com/in/muskan-pathan-2bb610300)  
+- 🐙 GitHub: [muskan1234-wq](https://github.com/muskan1234-wq)  
+
+---
+
+
+
+⭐️ Feel free to explore my projects and connect with me.
+
+
