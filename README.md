@@ -18,7 +18,27 @@ I am passionate about building real-world, impactful applications that combine s
 
 ## 📂 Featured Projects
 
-### 🚑 RapidRescue – Accident Detection & Alert System
+ 1.Product Management Dashboard (Full Stack Project)  
+
+A complete **MERN Stack Product Management System** with authentication and role-based access control.
+
+✨ Features:
+- JWT Authentication (Admin/User login)  
+- Admin can Add / Edit / Delete products  
+- Users can only view products  
+- Responsive UI with modern design  
+- Secure backend with Node.js & Express  
+- MongoDB database integration  
+
+🔗 Live Demo:  
+https://product-dashboard-mu-one.vercel.app/login  
+
+🛠 Tech Stack:
+React.js, Node.js, Express.js, MongoDB, JWT, CSS
+
+---
+
+### 2.🚑 RapidRescue – Accident Detection & Alert System
 - Android app that detects accidents using sensors  
 - Sends automatic SMS & call with live location  
 - Includes "I am OK" safety confirmation feature  
@@ -26,15 +46,27 @@ I am passionate about building real-world, impactful applications that combine s
 
 ---
 
-### ♿ Smart Voice-Controlled Wheelchair
-- Android app with voice + button controls  
-- Uses Arduino Uno, L298N motor driver & Bluetooth module  
-- Provides mobility assistance for disabled users  
-- Includes obstacle detection & emergency features
-  
+### 3.♿ Voice Controlled Smart Wheelchair  
+
+**IoT + Android-based smart wheelchair system** designed for physically challenged users.
+
+✨ Features:
+- Voice control using Google Speech Recognition  
+- Manual control via Android app buttons  
+- Speed control (Fast / Medium / Low)  
+- Emergency stop feature  
+- Bluetooth communication (HC-05)  
+- Firebase database integration  
+
+🔌 Hardware:
+Arduino Uno, L298N Motor Driver, DC Motors, HC-05 Bluetooth Module  
+
+📱 Android App:
+Built using Java in Android Studio  
+
 ---
 
-### 🌐 Full Stack Website MERN Stack Virtual Assistant (PHP + MySQL)
+### 4.🌐 Full Stack Website MERN Stack Virtual Assistant (PHP + MySQL)
 - User registration & login system  
 - Data stored in MySQL database  
 - Tested using XAMPP server  
